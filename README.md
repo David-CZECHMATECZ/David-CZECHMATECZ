@@ -35,9 +35,6 @@ chyby, proto si výstupy pečlivě zkontrolujte.*
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-lockup-dark.png">
-  <img src="assets/footer-lockup-light.png" alt="CZECHMATE CZ" height="52">
-</picture>
+<img src="assets/footer-lockup.png" alt="CZECHMATE CZ" height="52">
 
 </div>
