@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v26.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v26.png">
-  <img src="assets/banner-light-v26.png" alt="David Havlík, OSINT analytik" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v27.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v27.png">
+  <img src="assets/banner-light-v27.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
