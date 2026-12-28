@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v12.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v12.png">
-  <img src="assets/banner-light-v12.png" alt="David Havlík, OSINT analytik" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v13.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v13.png">
+  <img src="assets/banner-light-v13.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
 *Obrázek: AI generace z brandkitu.*
