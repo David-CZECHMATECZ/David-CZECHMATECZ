@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v30.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v30.png">
-  <img src="assets/banner-light-v30.png" alt="David Havlík, OSINT analytik" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v31.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v31.png">
+  <img src="assets/banner-light-v31.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
@@ -32,3 +32,10 @@ Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
 
 *Obsah byl vytvořen za přispění AI. Umělá inteligence může dělat
 chyby, proto si výstupy pečlivě zkontrolujte.*
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-lockup-dark.png">
+  <img src="assets/footer-lockup-light.png" alt="CZECHMATE CZ" height="52">
+</picture>
+</p>
