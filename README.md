@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v11.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v11.png">
-  <img src="assets/banner-light-v11.png" alt="David Havlík, OSINT analytik" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v12.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v12.png">
+  <img src="assets/banner-light-v12.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
-*Obrázek: AI generace z brandkitu, banner složen AI.*
+*Obrázek: AI generace z brandkitu.*
 
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
 ní chybí.
