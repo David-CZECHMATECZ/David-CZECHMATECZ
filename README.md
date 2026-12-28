@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @David-CZECHMATECZ
-- 👀 I’m interested in Open Source and Cyber Threat Intelligence (OSINT, CTI) and Information Security Management System (ISMS)
-- 🌱 I’m currently learning using AI in OSINT, CTI, ISMS
-- 💞️ I’m looking to collaborate on OSINT, CTI, ISMS projects
-- 📫 How to reach me ...using OSINT
-- 😄 Pronouns: David Havlik
-- ⚡ Fun fact: former investigative reporter
+# David Havlík
 
-<!---
-David-CZECHMATECZ/David-CZECHMATECZ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+OSINT analytik. Ve veřejných zdrojích hledám to, co v tiskové
+zprávě není, a hlavně to, co v ní chybí.
+
+**Čím se zabývám**
+
+- OSINT rešerše a prověrky: lidé, firmy, kauzy, cizí vliv
+- práce s českými registry a soudními daty
+- výuka OSINT: metodika a kurzy pro české prostředí
+
+**Co tu najdeš**
+
+- skripty a nástroje, které při práci opravdu používám
+- šablony pro sběr, třídění a citování důkazů
+- zápisky k metodě, ne k rozjetým případům
+
+**Kontakt**
+
+- nejrychlejší cesta je issue v konkrétním repozitáři
+- co nejde veřejně, řeším mimo GitHub
+
+Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
