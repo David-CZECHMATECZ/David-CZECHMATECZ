@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v31.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v31.png">
-  <img src="assets/banner-light-v31.png" alt="David Havlík, OSINT analytik" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v32.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v32.png">
+  <img src="assets/banner-light-v32.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
 <img src="assets/spacer-12.png" width="1" height="12" alt="">
