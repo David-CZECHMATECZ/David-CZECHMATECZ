@@ -35,6 +35,6 @@ chyby, proto si výstupy pečlivě zkontrolujte.*
 
 <div align="center">
 
-<img src="assets/footer-lockup.png" alt="CZECHMATE CZ" height="52">
+<img src="assets/footer-lockup.png" alt="CZECHMATE CZ" height="34">
 
 </div>
