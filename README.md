@@ -33,9 +33,11 @@ Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
 *Obsah byl vytvořen za přispění AI. Umělá inteligence může dělat
 chyby, proto si výstupy pečlivě zkontrolujte.*
 
-<p align="center">
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-lockup-dark.png">
   <img src="assets/footer-lockup-light.png" alt="CZECHMATE CZ" height="52">
 </picture>
-</p>
+
+</div>
