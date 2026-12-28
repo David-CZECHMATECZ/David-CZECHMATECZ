@@ -4,13 +4,8 @@
   <img src="assets/banner-light-v31.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
-<div align="center">
-
-<img src="assets/footer-icon.png" alt="CZECHMATE CZ" height="34">
-
-<p>Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v ní chybí.</p>
-
-</div>
+Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
+ní chybí.
 
 **Čím se zabývám**
 
@@ -40,6 +35,6 @@ chyby, proto si výstupy pečlivě zkontrolujte.*
 
 <div align="center">
 
-<img src="assets/footer-logo.png" alt="CZECHMATE CZ" height="26">
+<img src="assets/footer-lockup.png" alt="CZECHMATE CZ" height="34">
 
 </div>
