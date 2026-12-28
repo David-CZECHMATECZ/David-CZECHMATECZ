@@ -4,7 +4,7 @@
   <img src="assets/banner-light-v31.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
-<img src="assets/spacer-24.png" width="1" height="24" alt="">
+<img src="assets/spacer-12.png" width="1" height="12" alt="">
 
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
 ní chybí.
