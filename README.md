@@ -24,7 +24,7 @@ ní chybí.
 **Kontakt**
 
 - mobil: +420 736 531 184
-- e-mail: david.havlik@czechmatecz.com
+- e-mail: [david.havlik@czechmatecz.com](mailto:david.havlik@czechmatecz.com)
 - nejrychlejší cesta je issue v konkrétním repozitáři
 - co nejde veřejně, řeším mimo GitHub
 
@@ -38,8 +38,8 @@ Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
 
 *Obsah byl vytvořen za přispění AI. Umělá inteligence může dělat chyby, proto si výstupy pečlivě zkontrolujte.*
 
-<p><img src="assets/footer-logo.png" alt="CZECHMATE CZ" height="26"></p>
+<p><a href="https://czechmatecz.com"><img src="assets/footer-logo.png" alt="CZECHMATE CZ" height="26"></a></p>
 
-<p><img src="assets/footer-icon.png" alt="CZECHMATE CZ" height="34"></p>
+<p><a href="https://czechmatecz.com"><img src="assets/footer-icon.png" alt="CZECHMATE CZ" height="34"></a></p>
 
 </div>
