@@ -4,8 +4,6 @@
   <img src="assets/banner-light-v13.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
-*Obrázek: AI generace z brandkitu.*
-
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
 ní chybí.
 
@@ -23,6 +21,8 @@ ní chybí.
 
 **Kontakt**
 
+- mobil: +420 736 531 184
+- e-mail: david.havlik@czechmatecz.com
 - nejrychlejší cesta je issue v konkrétním repozitáři
 - co nejde veřejně, řeším mimo GitHub
 
