@@ -4,7 +4,7 @@
   <img src="assets/banner-light-v9.png" alt="David Havlík, OSINT analytik" width="100%">
 </picture>
 
-<sub>*Obrázek: AI generace z brandkitu, banner složen AI.*</sub>
+*Obrázek: AI generace z brandkitu, banner složen AI.*
 
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
 ní chybí.
