@@ -25,3 +25,8 @@ ní chybí.
 - co nejde veřejně, řeším mimo GitHub
 
 Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
+
+---
+
+*Obsah byl vytvořen za přispění AI. Umělá inteligence může dělat
+chyby, proto si výstupy pečlivě zkontrolujte.*
