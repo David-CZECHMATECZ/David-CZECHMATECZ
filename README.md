@@ -32,6 +32,8 @@ Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
 
 <div align="center">
 
+<img src="assets/spacer-12.png" width="1" height="12" alt="">
+
 *Obsah byl vytvořen za přispění AI. Umělá inteligence může dělat chyby, proto si výstupy pečlivě zkontrolujte.*
 
 <p><img src="assets/footer-logo.png" alt="CZECHMATE CZ" height="26"></p>
