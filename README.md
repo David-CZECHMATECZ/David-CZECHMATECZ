@@ -1,4 +1,8 @@
-<img src="assets/banner.png" alt="David Havlík, OSINT analytik" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img src="assets/banner-light.png" alt="David Havlík, OSINT analytik" width="100%">
+</picture>
 
 Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
 ní chybí.
