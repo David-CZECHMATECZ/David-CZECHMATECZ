@@ -1,7 +1,7 @@
-# David Havlík
+<img src="assets/banner.png" alt="David Havlík, OSINT analytik" width="100%">
 
-OSINT analytik. Ve veřejných zdrojích hledám to, co v tiskové
-zprávě není, a hlavně to, co v ní chybí.
+Ve veřejných zdrojích hledám to, co v tiskové zprávě není, a hlavně to, co v
+ní chybí.
 
 **Čím se zabývám**
 
