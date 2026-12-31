@@ -17,9 +17,12 @@ ní chybí.
 
 **Co tu najdeš**
 
-- skripty a nástroje, které při práci opravdu používám
-- šablony pro sběr, třídění a citování důkazů
-- zápisky k metodě, ne k rozjetým případům
+- [osintczech](https://github.com/David-CZECHMATECZ/osintczech) — katalog
+  českých OSINT zdrojů (státní správa, soudy, IZS, média, otevřená data) ve
+  třech jazycích, s taxonomií a metodikou
+- [nkod-aplikace](https://github.com/David-CZECHMATECZ/nkod-aplikace) — denní
+  série evidence aplikací nad českými otevřenými daty: co přibylo, co ubylo
+  a od kdy
 
 **Kontakt**
 
@@ -28,7 +31,8 @@ ní chybí.
 - nejrychlejší cesta je issue v konkrétním repozitáři
 - co nejde veřejně, řeším mimo GitHub
 
-Tenhle profil není sbírka odkazů. Držím tu jen to, co používám.
+Tenhle profil není sbírka odkazů. Držím tu jen to, co je hotové a doložené —
+nástroje, které při práci používám, zůstávají mimo veřejná repa.
 
 ---
 
